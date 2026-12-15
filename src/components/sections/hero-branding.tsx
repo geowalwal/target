@@ -17,7 +17,7 @@ const HeroBranding = () => {
         {[...Array(10)].map((_, i) => (
           <div key={i} className="flex items-center mx-4">
             <img 
-              src="https://imgur.com/KVeS7Fb" 
+              src="https://i.imgur.com/Quntd7A.png" 
               alt="Crumbl Cookies Logo" 
               className="h-8 sm:h-10 w-auto object-contain"
             />
@@ -26,7 +26,7 @@ const HeroBranding = () => {
         {[...Array(10)].map((_, i) => (
           <div key={`dup-${i}`} className="flex items-center mx-4">
             <img 
-              src="https://imgur.com/KVeS7Fb" 
+              src="https://i.imgur.com/Quntd7A.png" 
               alt="Crumbl Cookies Logo" 
               className="h-8 sm:h-10 w-auto object-contain"
             />
@@ -44,7 +44,7 @@ const HeroBranding = () => {
             {/* Main Card Image */}
             <div className="relative z-10 w-[240px] sm:w-[320px] mx-auto transition-transform duration-500 group-hover:scale-105">
               <img 
-                src="https://imgur.com/KVeS7Fb" 
+                src="https://i.imgur.com/E84A7Kg.png" 
                 alt="Crumbl $100 Gift Card" 
                 className="w-full h-auto"
               />
@@ -83,4 +83,3 @@ const HeroBranding = () => {
 };
 
 export default HeroBranding;
-
